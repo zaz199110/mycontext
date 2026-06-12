@@ -1,0 +1,16 @@
+# 本地工具目录，不上传
+PM-Make/
+MyContext-docs/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+
+# 密钥与本地配置（双重保险）
+**/.env
+**/.env.local
+**/secrets.json
+**/dev-key.local.ts
+**/dev-key.local.js

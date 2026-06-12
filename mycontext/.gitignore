@@ -1,0 +1,21 @@
+node_modules/
+dist/
+out/
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.local
+.env.*
+!.env.example
+secrets.json
+**/MyContext/secrets.json
+packages/core/src/config/dev-key.local.ts
+packages/core/dist/config/dev-key.local.*
+
+# Vite / Electron dev caches
+.vite/
+.cache/
+*.log
+.DS_Store
+Thumbs.db

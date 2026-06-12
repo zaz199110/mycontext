@@ -1,0 +1,27 @@
+{
+  "name": "mycontext",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Personal context brain — Electron + CLI",
+  "scripts": {
+    "dev": "pnpm --filter @mycontext/desktop dev",
+    "build": "pnpm -r build",
+    "cli": "pnpm --filter @mycontext/cli start",
+    "setup:local": "pnpm --filter @mycontext/shared --filter @mycontext/core build && tsx scripts/init-local-config.ts",
+    "typecheck": "pnpm -r typecheck",
+    "db:init": "pnpm --filter @mycontext/db init",
+    "postinstall": "pnpm rebuild better-sqlite3 || echo \"Run: cd node_modules/.pnpm/better-sqlite3@*/node_modules/better-sqlite3 && npm run build-release\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@mycontext/core": "workspace:*",
+    "@mycontext/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "packageManager": "pnpm@9.15.0"
+}
